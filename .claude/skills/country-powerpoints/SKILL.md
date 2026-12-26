@@ -1,6 +1,6 @@
 ---
 name: country-powerpoints
-description: Creates two detailed PowerPoint (.pptx) files about a country - one on the country as a whole (founding, history, every ruler and the popular figures of each reign, culture, traditions, clothes, food) and one on its regions and cities. Use when the user names a country, nationality or language and asks for a PowerPoint, e.g. "create a PowerPoint for Russian", "make the Chinese one", "PowerPoint about Japan".
+description: Creates two detailed PowerPoint (.pptx) files about a country - one on the country as a whole (founding, full history with wars and dark periods, every ruler and the popular figures of each reign, holidays and why they are celebrated, culture, clothes, food) and one on its regions and cities, with names also in the country's own language. Use when the user names a country, nationality or language and asks for a PowerPoint, e.g. "create a PowerPoint for Russian", "make the Chinese one", "PowerPoint about Japan".
 ---
 
 # Country PowerPoints
@@ -14,7 +14,15 @@ word fits several with no obvious main one (e.g. "Arabic"); otherwise go ahead.
 
 1. **Overview**: map position, capital, population, area, languages, currency, government today.
 2. **Founding**: how, when and by whom the country was founded, and what was there before.
-3. **History**: each major era in order, with a timeline.
+3. **History**: the whole history, event by event, not only a timeline. Open each era with a
+   timeline, then give every major event its own page: when, why, what happened, what it cost,
+   what it changed, and what is disputed.
+   - Cover wars, conquests, revolts, revolutions, reforms, famines, disasters and recent history up to today.
+   - Give the Second World War its own section wherever the country was involved: how it entered,
+     the main battles, life at home, crimes suffered and committed, the dead, and the aftermath.
+   - Tell dark periods honestly: purges, secret police, spy hunts, camps, massacres, deportations,
+     slavery, colonial rule. Explain who was accused, why, and what happened to them.
+   - Give disputed death tolls as ranges, and say when the country and others tell it differently.
 4. **Rulers**: every king, queen, emperor or equivalent, in order, grouped by dynasty.
    Where the monarchy ended or never existed, continue with the heads of state who
    actually governed, up to today. For each ruler:
@@ -38,7 +46,10 @@ word fits several with no obvious main one (e.g. "Arabic"); otherwise go ahead.
    - Include controversial figures and describe them neutrally. Mark legends as legends.
 5. **Development**: how the country grew and changed into what it is today
    (economy, society, technology, borders, politics).
-6. **Culture and traditions**: customs, holidays, religion, arts, music, etiquette.
+6. **Culture and traditions**: customs, religion, arts, music, etiquette, and **holidays**.
+   For each holiday give the date, why it is celebrated and where it comes from, how people
+   celebrate it, and what they say to each other. Give each major holiday its own page. Put the rest in
+   tables: public holidays, religious and folk days, memorial and professional days, and the holidays of minority peoples.
 7. **Clothes**: traditional dress and what people wear now.
 8. **Food**: main dishes, drinks and eating customs.
 9. **Sources**.
@@ -103,6 +114,20 @@ discussed highlighted:
 - Use a projection that suits the country, and handle ones crossing the 180° meridian
   (e.g. Russia) so they are not split. Show disputed borders as disputed. Credit the data.
 - When checking the slides, confirm each highlight matches the place named on its slide.
+
+## Names in the country's own language (required in both files)
+
+Write the name of things in the country's own language and script beside the English: rulers,
+popular figures, events, battles, holidays and greetings, regions, cities, foods, clothes, crafts and
+chapter titles (Cyrillic for Russian, kanji and kana for Japanese, characters for Chinese).
+
+- The user reads Russian, so for Russian write the names only, with no transliteration or
+  pronunciation. For another script, follow what the user says; if they have not said, add a
+  reading such as pinyin or romaji.
+- Give the native names one consistent look (their own accent colour) so they are easy to spot.
+- Take names of people and places from the matching article in that language's Wikipedia and read
+  through them all: links can lead to a disambiguation page or the wrong person.
+- Allow for the width of the native script, and check that long names do not wrap over other text.
 
 ## Accuracy
 
