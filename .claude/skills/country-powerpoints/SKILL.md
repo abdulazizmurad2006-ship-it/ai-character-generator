@@ -55,6 +55,25 @@ languages, ethnic groups and a note on what is distinctive. State in the deck an
 reply which cities were included and the cut-off used; never imply full coverage
 that is not there. End with sources.
 
+### Locator maps (required in file 2)
+
+Every region and city section shows a map of the **whole country** with the place being
+discussed highlighted:
+
+- Region: fill its real boundary in the accent colour, with the other regions muted.
+- City: highlight its region, and mark the city with a labelled pin at its real
+  coordinates. Fill the city's own boundary instead when it is large enough to see.
+- If the place is too small to see at country scale, add a zoomed inset.
+- Keep the map in the same position, size and style on every profile, so only the
+  highlight changes. Cities covered only in tables are all pinned on their region's map.
+- Draw maps from real boundary data, never freehand or with an image generator. Natural
+  Earth works: `ne_10m_admin_0_countries`, `ne_10m_admin_1_states_provinces` and
+  `ne_10m_populated_places` in `geojson/` of github.com/nvkelso/natural-earth-vector.
+  Check its regions against the current official list, as it can be out of date.
+- Use a projection that suits the country, and handle ones crossing the 180° meridian
+  (e.g. Russia) so they are not split. Show disputed borders as disputed. Credit the data.
+- When checking the slides, confirm each highlight matches the place named on its slide.
+
 ## Accuracy
 
 - Research with web search; do not rely on memory for dates, deaths, populations or areas.
