@@ -1,6 +1,6 @@
 ---
 name: country-powerpoints
-description: Creates two detailed PowerPoint (.pptx) files about a country - one on the country as a whole (founding, full history with wars and dark periods, every ruler and the popular figures of each reign, holidays and why they are celebrated, culture, clothes, food) and one on its regions and cities, with names also in the country's own language. Use when the user names a country, nationality or language and asks for a PowerPoint, e.g. "create a PowerPoint for Russian", "make the Chinese one", "PowerPoint about Japan".
+description: Creates two detailed PowerPoint (.pptx) files about a country - one on the country as a whole (founding, full history with wars and dark periods, every ruler and the popular figures of each reign, today's politicians and parties, holidays and why they are celebrated, culture, clothes, food) and one on its regions and cities, with names also in the country's own language. Use when the user names a country, nationality or language and asks for a PowerPoint, e.g. "create a PowerPoint for Russian", "make the Chinese one", "PowerPoint about Japan".
 ---
 
 # Country PowerPoints
@@ -44,15 +44,29 @@ word fits several with no obvious main one (e.g. "Arabic"); otherwise go ahead.
    - If no well-known figure is recorded for a short or poorly documented reign, say so; never
      invent one. Say which figures were chosen, and do not claim the list is complete.
    - Include controversial figures and describe them neutrally. Mark legends as legends.
-5. **Development**: how the country grew and changed into what it is today
+   - **Check who is missing before finishing.** Go field by field (writers, painters, composers, scientists,
+     explorers, inventors, commanders, revolutionaries, saints, actors, directors, singers of every style,
+     comedians, television hosts, athletes, business people, dissidents) and era by era up to this year, and
+     compare with "greatest people" polls. Ask whom an ordinary person there would name. Give the best known a
+     full page and put the rest in tables with name, name in the country's language, years and "known for".
+5. **Politics today** (current on the day of making, checked by web search, with the date stated):
+   - how power really works, and how free elections, courts and media are
+   - the leader's circle: who they are, how they know the leader, and what they control, with a life page for
+     each main person; family, business friends, and those who fell from favour
+   - the whole government, parliament leaders, top courts, security and central bank, and every regional leader
+   - **every political party**: a page for each one in parliament (founded, leader, aims, last result), tables for
+     all other registered parties and for banned or merged ones, and a chart of the last election
+   - the opposition, including those in prison or exile
+   - Keep it neutral. Mark rumours as "reported" or "not proved", and officials in occupied land as disputed.
+6. **Development**: how the country grew and changed into what it is today
    (economy, society, technology, borders, politics).
-6. **Culture and traditions**: customs, religion, arts, music, etiquette, and **holidays**.
+7. **Culture and traditions**: customs, religion, arts, music, etiquette, and **holidays**.
    For each holiday give the date, why it is celebrated and where it comes from, how people
    celebrate it, and what they say to each other. Give each major holiday its own page. Put the rest in
    tables: public holidays, religious and folk days, memorial and professional days, and the holidays of minority peoples.
-7. **Clothes**: traditional dress and what people wear now.
-8. **Food**: main dishes, drinks and eating customs.
-9. **Sources**.
+8. **Clothes**: traditional dress and what people wear now.
+9. **Food**: main dishes, drinks and eating customs.
+10. **Sources**.
 
 Do not drop rulers or popular figures to save space. Give important rulers their own slide; for short or
 poorly recorded reigns, use tables that still cover every point above.
