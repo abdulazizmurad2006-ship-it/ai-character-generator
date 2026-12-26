@@ -60,9 +60,18 @@ that is not there. End with sources.
 Every region and city section shows a map of the **whole country** with the place being
 discussed highlighted:
 
-- Region: fill its real boundary in the accent colour, with the other regions muted.
+- **Map style** (the user's reference is the Seterra quiz map): every region outlined with a
+  thin light border, the country in one mid tone, neighbouring countries in a clearly darker
+  shade of it, sea in light blue, and the highlight in a strongly contrasting colour. Colours
+  can follow the deck's palette as long as those four stay easy to tell apart.
+- `locator_map.py` beside this file draws the region maps in this style (needs matplotlib,
+  shapely and pyproj). `samples/primorsky-krai-map.png` shows the result. City fills and
+  zoomed insets still have to be added to it. Select regions by code using `--list`, and check
+  that each code is the right place: for Russia the data swaps Moscow city (`RU-MOS`) and
+  Moscow Oblast (`RU-MOW`), and Crimea and Sevastopol (`UA-43`, `UA-40`) go in `--disputed`.
+- Region: fill its real boundary in the accent colour, with the other regions in the plain country colour.
 - City: fill the city's own area in the strong accent colour, with its region in a lighter
-  tint of the same colour and the rest of the country muted. Label it by name.
+  tint of the same colour and the rest in the plain country colour. Label it by name.
 - **Never mark a place with a circle, ring, dot or pin.** Highlight by colouring the
   actual shape of the area.
 - If the city is too small to see at country scale, keep the region highlighted on the
