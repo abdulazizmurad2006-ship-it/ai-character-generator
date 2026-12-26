@@ -183,6 +183,9 @@ attention-grabbing. Design each country from scratch; never reuse a generic temp
 - Write in English unless the user asks for another language.
 - Split long content over more slides and put extra detail in the speaker notes.
 - Save to `presentations/<Country>/`.
+- **Long decks fail on phones.** A 322-slide file opened in PowerPoint on Android; a 710-slide one gave "Can't
+  open file". When a tidied deck passes about 280 slides, also cut it at chapter breaks with `split_pptx.py`
+  into parts of at most 280 slides, save them in `phone/`, and send those parts first.
 - Run `tidy_pptx.py` (beside this file) on each finished .pptx, so that strict phone and web
   apps can open it, and also send a PDF copy of each file.
 - Before delivering, convert to PDF with `soffice --headless --convert-to pdf`, render with
