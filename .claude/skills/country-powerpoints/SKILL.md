@@ -60,10 +60,11 @@ that is not there. End with sources.
 Every region and city section shows a map of the **whole country** with the place being
 discussed highlighted:
 
-- **Map style** (the user's reference is the Seterra quiz map): every region outlined with a
-  thin light border, the country in one mid tone, neighbouring countries in a clearly darker
-  shade of it, sea in light blue, and the highlight in a strongly contrasting colour. Colours
-  can follow the deck's palette as long as those four stay easy to tell apart.
+- **Map style**: every region outlined with a thin light border, the country in one mid tone, and
+  the highlight in a strongly contrasting colour. Colours can follow the deck's palette as
+  long as these stay easy to tell apart.
+- **Never show neighbouring countries**, not even faintly. Draw only the country the deck is
+  about, on the plain slide background, with no sea colour. This includes zoomed insets.
 - `locator_map.py` beside this file draws the region maps in this style (needs matplotlib,
   shapely and pyproj). `samples/primorsky-krai-map.png` shows the result. City fills and
   zoomed insets still have to be added to it. Select regions by code using `--list`, and check
@@ -80,7 +81,7 @@ discussed highlighted:
   highlight changes. For cities covered only in tables, fill and label
   their areas together on their region's map.
 - Draw maps from real boundary data, never freehand or with an image generator. Natural
-  Earth works: `ne_10m_admin_0_countries`, `ne_10m_admin_1_states_provinces` and
+  Earth works: `ne_10m_admin_1_states_provinces` and
   `ne_10m_urban_areas` in `geojson/` of github.com/nvkelso/natural-earth-vector. For city
   boundaries, try the ADM2/ADM3 files of github.com/wmgeolab/geoBoundaries first, then the
   urban areas. If neither has the city, highlight the smallest district containing it and

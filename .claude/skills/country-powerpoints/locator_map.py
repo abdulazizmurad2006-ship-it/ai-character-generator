@@ -5,8 +5,9 @@ python3 locator_map.py DATA_DIR ISO_A3 REGION_CODE OUT.png [--disputed "CODE,COD
 Regions are chosen by ISO 3166-2 code (e.g. RU-PRI), because names in the data can be
 duplicated or missing. --list prints the codes and names.
 
-DATA_DIR holds ne_10m_admin_1_states_provinces.geojson and
-ne_50m_admin_0_countries.geojson from Natural Earth (public domain).
+Only the country itself is drawn, never its neighbours. The background is transparent
+unless --background is given. DATA_DIR holds ne_10m_admin_1_states_provinces.geojson
+from Natural Earth (public domain).
 """
 import argparse, json, os
 import matplotlib
@@ -18,11 +19,12 @@ from pyproj import CRS, Transformer
 from shapely.geometry import shape, box
 from shapely.ops import transform, unary_union
 
-SEA, NEIGHBOUR, COUNTRY, BORDER, HILITE = "#A5D0DD", "#186A3B", "#1E8449", "#D5F0DD", "#FFC72C"
+COUNTRY, DISPUTED, BORDER, HILITE = "#1E8449", "#8FBFA1", "#D5F0DD", "#FFC72C"
 
 ap = argparse.ArgumentParser()
 ap.add_argument("data"); ap.add_argument("iso"); ap.add_argument("region"); ap.add_argument("out")
 ap.add_argument("--disputed", default="", help="comma-separated codes to hatch as disputed")
+ap.add_argument("--background", default="none", help="background colour, e.g. white")
 ap.add_argument("--list", action="store_true", help="print region codes and names, then exit")
 a = ap.parse_args()
 
@@ -78,13 +80,9 @@ px, py = (x1 - x0) * .04, (y1 - y0) * .06
 w, h = x1 - x0 + 2 * px, y1 - y0 + 2 * py
 fig = plt.figure(figsize=(12, 12 * h / w)); ax = fig.add_axes([0, 0, 1, 1])
 ax.set_xlim(x0 - px, x1 + px); ax.set_ylim(y0 - py, y1 + py); ax.set_aspect("equal"); ax.axis("off")
-fig.patch.set_facecolor(SEA)
-for f in load("ne_50m_admin_0_countries"):
-    if f["properties"]["ADM0_A3"] != a.iso:
-        patch(project(shape(f["geometry"]).buffer(0)), fc=NEIGHBOUR, ec="#2B7D4E", lw=.5)
 for n, g in shapes:
-    if n in disputed: patch(g, fc=NEIGHBOUR, ec=BORDER, lw=.5, hatch="////")
+    if n in disputed: patch(g, fc=DISPUTED, ec="white", lw=.5, hatch="////")
     else: patch(g, fc=COUNTRY, ec=BORDER, lw=.6)
 patch(dict(shapes)[a.region], fc=HILITE, ec="white", lw=1.4, zorder=5)
-fig.savefig(a.out, dpi=200, facecolor=SEA)
+fig.savefig(a.out, dpi=200, facecolor=a.background)
 print(f"{len(regions)} regions, {len(disputed)} disputed, highlighted {a.region}")
