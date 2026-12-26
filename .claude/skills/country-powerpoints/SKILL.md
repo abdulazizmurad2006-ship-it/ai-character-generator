@@ -66,8 +66,8 @@ discussed highlighted:
 - **Never show neighbouring countries**, not even faintly. Draw only the country the deck is
   about, on the plain slide background, with no sea colour. This includes zoomed insets.
 - `locator_map.py` beside this file draws the region maps in this style (needs matplotlib,
-  shapely and pyproj). `samples/primorsky-krai-map.png` shows the result. City fills and
-  zoomed insets still have to be added to it. Select regions by code using `--list`, and check
+  shapely and pyproj). `samples/primorsky-krai-map.png` shows the result. With `--city`
+  it adds a zoomed inset with the city filled in (`samples/vladivostok-map.png`). Select regions by code using `--list`, and check
   that each code is the right place: for Russia the data swaps Moscow city (`RU-MOS`) and
   Moscow Oblast (`RU-MOW`), and Crimea and Sevastopol (`UA-43`, `UA-40`) go in `--disputed`.
 - Region: fill its real boundary in the accent colour, with the other regions in the plain country colour.
