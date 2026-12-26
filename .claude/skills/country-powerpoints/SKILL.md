@@ -64,15 +64,39 @@ that is not there. End with sources.
 - Say whether an area or population is for the city proper or the metropolitan area.
 - Mark disputed territories as disputed. Avoid ethnic stereotypes.
 
+## Design
+
+The decks must be beautiful, clearly tied to the country, well ordered, academic and
+attention-grabbing. Design each country from scratch; never reuse a generic template.
+
+- **Country identity**: before building, choose a palette, a font pairing and one or two
+  motifs from the country's own art, architecture, textiles or landscape (e.g. Khokhloma or
+  Gzhel patterns for Russia, porcelain blue or lattice windows for China). Do more than
+  recolour slides with the flag, and avoid cliches, caricature and misused sacred symbols.
+- **Both files match**: same visual identity, with an accent colour per era (file 1) or
+  per region (file 2) so the viewer always knows where they are.
+- **Grabs attention**: a striking cover, bold section openers, large relevant images, and
+  a compelling fact, question or quote to open each section. Quotes must be real and sourced.
+- **Academic**: precise neutral wording, short source references on the slides, captions on
+  images and charts, full source list at the end.
+- **Ordered**: contents slide, numbered sections, slide numbers, history strictly
+  chronological, and the same layout for every ruler and for every city.
+- **Readable**: headline states the slide's main point; little text per slide; strong
+  contrast; body text at least 16 pt and tables at least 12 pt. Vary layouts between
+  sections (timeline, map, profile, chart, full-page image). Avoid walls of bullets.
+- **Images**: use real, freely licensed photos, maps and portraits, with credit. Never pass
+  off a generated image as a real person, place or artefact. If images cannot be
+  downloaded, use drawn motifs, maps and charts, and tell the user.
+- Use fonts that work on a normal PowerPoint install, and that support the country's script.
+
 ## Building the files
 
 - Use the pptx skill if available, otherwise python-pptx.
 - Write in English unless the user asks for another language.
-- Use one consistent design across both files, with section dividers, tables, timelines
-  and charts. Keep slides readable: split long content over more slides and put extra
-  detail in the speaker notes.
+- Split long content over more slides and put extra detail in the speaker notes.
 - Save to `presentations/<Country>/`.
 - Before delivering, convert to PDF with `soffice --headless --convert-to pdf`, render with
-  `pdftoppm`, and look at the slides for overflowing or overlapping text. Check the ruler
+  `pdftoppm`, and look at the slides for overflowing or overlapping text,
+  weak contrast and dull or repetitive slides; fix them and render again. Check the ruler
   list and region list against a source for omissions.
 - Send both files to the user, with a short note on any gaps or uncertain facts.
