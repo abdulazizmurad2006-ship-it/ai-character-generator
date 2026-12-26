@@ -61,14 +61,21 @@ Every region and city section shows a map of the **whole country** with the plac
 discussed highlighted:
 
 - Region: fill its real boundary in the accent colour, with the other regions muted.
-- City: highlight its region, and mark the city with a labelled pin at its real
-  coordinates. Fill the city's own boundary instead when it is large enough to see.
-- If the place is too small to see at country scale, add a zoomed inset.
+- City: fill the city's own area in the strong accent colour, with its region in a lighter
+  tint of the same colour and the rest of the country muted. Label it by name.
+- **Never mark a place with a circle, ring, dot or pin.** Highlight by colouring the
+  actual shape of the area.
+- If the city is too small to see at country scale, keep the region highlighted on the
+  country map and add a zoomed inset of the region with the city's shape filled in.
 - Keep the map in the same position, size and style on every profile, so only the
-  highlight changes. Cities covered only in tables are all pinned on their region's map.
+  highlight changes. For cities covered only in tables, fill and label
+  their areas together on their region's map.
 - Draw maps from real boundary data, never freehand or with an image generator. Natural
   Earth works: `ne_10m_admin_0_countries`, `ne_10m_admin_1_states_provinces` and
-  `ne_10m_populated_places` in `geojson/` of github.com/nvkelso/natural-earth-vector.
+  `ne_10m_urban_areas` in `geojson/` of github.com/nvkelso/natural-earth-vector. For city
+  boundaries, try the ADM2/ADM3 files of github.com/wmgeolab/geoBoundaries first, then the
+  urban areas. If neither has the city, highlight the smallest district containing it and
+  say so in the caption.
   Check its regions against the current official list, as it can be out of date.
 - Use a projection that suits the country, and handle ones crossing the 180° meridian
   (e.g. Russia) so they are not split. Show disputed borders as disputed. Credit the data.
