@@ -1,6 +1,6 @@
 ---
 name: country-powerpoints
-description: Creates two detailed PowerPoint (.pptx) files about a country - one on the country as a whole (founding, history, every ruler, culture, traditions, clothes, food) and one on its regions and cities. Use when the user names a country, nationality or language and asks for a PowerPoint, e.g. "create a PowerPoint for Russian", "make the Chinese one", "PowerPoint about Japan".
+description: Creates two detailed PowerPoint (.pptx) files about a country - one on the country as a whole (founding, history, every ruler and the popular figures of each reign, culture, traditions, clothes, food) and one on its regions and cities. Use when the user names a country, nationality or language and asks for a PowerPoint, e.g. "create a PowerPoint for Russian", "make the Chinese one", "PowerPoint about Japan".
 ---
 
 # Country PowerPoints
@@ -23,6 +23,19 @@ word fits several with no obvious main one (e.g. "Arabic"); otherwise go ahead.
    - how they ruled (style, policies, reforms, wars)
    - what the country was like under them
    - the main events of their time
+   - their whole life: birth, family, childhood, path to power, marriage and children, last years, death
+   - the popular figures of their time (see below)
+
+   **Popular figures (required for every country).** After each ruler, cover all the well-known
+   people who were active during that reign: writers, artists, musicians, scientists, thinkers,
+   religious figures, explorers, generals, politicians, rebels, athletes, and women as well as men.
+   - Tell each person's entire life in detail: birth and family, youth and education, rise, main
+     achievements, relationship with the ruler, later years, and when and how they died.
+   - Give each important figure their own page, placed directly after the ruler of the time when
+     they mattered most. If they lived under several rulers, name the others on the page.
+   - If no well-known figure is recorded for a short or poorly documented reign, say so; never
+     invent one. Say which figures were chosen, and do not claim the list is complete.
+   - Include controversial figures and describe them neutrally. Mark legends as legends.
 5. **Development**: how the country grew and changed into what it is today
    (economy, society, technology, borders, politics).
 6. **Culture and traditions**: customs, holidays, religion, arts, music, etiquette.
@@ -30,7 +43,7 @@ word fits several with no obvious main one (e.g. "Arabic"); otherwise go ahead.
 8. **Food**: main dishes, drinks and eating customs.
 9. **Sources**.
 
-Do not drop rulers to save space. Give important rulers their own slide; for short or
+Do not drop rulers or popular figures to save space. Give important rulers their own slide; for short or
 poorly recorded reigns, use tables that still cover every point above.
 
 ## File 2: `<Country>-2-Cities-and-Regions.pptx` - every region and city
@@ -116,7 +129,7 @@ attention-grabbing. Design each country from scratch; never reuse a generic temp
 - **Academic**: precise neutral wording, short source references on the slides, captions on
   images and charts, full source list at the end.
 - **Ordered**: contents slide, numbered sections, slide numbers, history strictly
-  chronological, and the same layout for every ruler and for every city.
+  chronological, and the same layout for every ruler, for every popular figure and for every city.
 - **Readable**: headline states the slide's main point; little text per slide; strong
   contrast; body text at least 16 pt and tables at least 12 pt. Vary layouts between
   sections (timeline, map, profile, chart, full-page image). Avoid walls of bullets.
@@ -134,5 +147,5 @@ attention-grabbing. Design each country from scratch; never reuse a generic temp
 - Before delivering, convert to PDF with `soffice --headless --convert-to pdf`, render with
   `pdftoppm`, and look at the slides for overflowing or overlapping text,
   weak contrast and dull or repetitive slides; fix them and render again. Check the ruler
-  list and region list against a source for omissions.
+  list, popular figures and region list against a source for omissions.
 - Send both files to the user, with a short note on any gaps or uncertain facts.
