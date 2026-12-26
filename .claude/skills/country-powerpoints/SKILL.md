@@ -144,6 +144,8 @@ attention-grabbing. Design each country from scratch; never reuse a generic temp
 - Write in English unless the user asks for another language.
 - Split long content over more slides and put extra detail in the speaker notes.
 - Save to `presentations/<Country>/`.
+- Run `tidy_pptx.py` (beside this file) on each finished .pptx, so that strict phone and web
+  apps can open it, and also send a PDF copy of each file.
 - Before delivering, convert to PDF with `soffice --headless --convert-to pdf`, render with
   `pdftoppm`, and look at the slides for overflowing or overlapping text,
   weak contrast and dull or repetitive slides; fix them and render again. Check the ruler
